@@ -79,3 +79,37 @@ Authorship
     Version: 1.2.1
 
     Updated: March 12, 2026
+## Bash Scripts Using Text Processing Tools
+
+### Project Overview
+
+This project demonstrates Bash scripting and Linux text-processing commands to analyze and process log files.
+
+### Scripts
+
+1. `count_errors.sh` – Counts ERROR entries by date using grep, cut, sort, and uniq.
+2. `summarize_logs.sh` – Counts INFO, WARNING, and ERROR entries.
+3. `clean_app_output.sh` – Replaces occurrences of "fail" with "FAILURE" and saves the result to `cleaned_app_output.log`.
+4. `list_backup_times.sh` – Lists timestamps for backup jobs.
+5. `check_retries.sh` – Finds retry warnings and counts matching lines.
+
+### Sample Files
+
+- `text_files/system.log`
+- `text_files/app_output.log`
+
+### How to Run
+
+Run the scripts from the repository root:
+
+```bash
+./bin/count_errors.sh text_files/system.log
+./bin/summarize_logs.sh text_files/system.log
+./bin/clean_app_output.sh text_files/app_output.log
+./bin/list_backup_times.sh text_files/system.log
+./bin/check_retries.sh text_files/system.log
+```
+
+### Requirements
+
+The scripts use Bash and standard Linux text-processing utilities. Make sure the scripts have executable permissions.

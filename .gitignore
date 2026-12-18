@@ -17,6 +17,8 @@ ehthumbs_vista.db
 
 # Logs
 *.log
+!text_files/
+!text_files/*.log
 log/
 logs/
 

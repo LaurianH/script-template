@@ -1,0 +1,10 @@
+2025-08-01 08:00:00 INFO System started
+2025-08-01 08:05:12 ERROR Disk space low
+2025-08-01 08:10:15 INFO User logged in
+2025-08-01 08:15:23 INFO Starting backup job
+2025-08-01 08:18:12 WARNING Retry limit approaching
+2025-08-01 08:20:00 ERROR Network connection failed
+2025-08-01 08:25:30 WARNING CPU usage high
+2025-08-01 08:30:00 INFO Backup completed
+2025-08-01 08:35:00 ERROR Service unavailable
+2025-08-01 08:40:00 WARNING Memory usage high
