@@ -1,3 +1,4 @@
+
 #!/bin/bash
 
 # Replaces 'fail' (any case) with 'FAILURE' in a copy of the file.
@@ -10,4 +11,4 @@ if [ ! -f "$file" ]; then
     exit 1
 fi
 
-sed -E 's/[Ff][Aa][Ii][Ll]ed/FAILURE/Ig; s/[Ff][Aa][Ii][Ll]/FAILURE/Ig' "$file" | tee "$outfile"
+sed -E 's/[Ff][Aa][Ii][Ll]([Ee][Dd])?/FAILURE/g' "$file" | tee "$outfile"
